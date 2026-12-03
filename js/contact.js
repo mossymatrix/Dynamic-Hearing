@@ -17,7 +17,8 @@ if (form && window.fetch && window.FormData && window.URLSearchParams) {
       if (!response.ok) throw new Error('Request failed');
       window.location.assign(form.action);
     } catch {
-      status.textContent = 'Your request could not be sent. Your information is still here. Please try again, call 352-234-6030, or email dynahear@gmail.com.';
+      status.textContent =
+        'Your request could not be sent. Your information is still here. Please try again, call 352-234-6030, or email dynahear@gmail.com.';
       button.disabled = false;
       form.removeAttribute('aria-busy');
     }

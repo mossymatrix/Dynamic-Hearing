@@ -1,0 +1,5 @@
+# Keep third-party and generated assets in their original format.
+css/bootstrap.min.css
+img/
+favicon.svg
+sitemap.xml
